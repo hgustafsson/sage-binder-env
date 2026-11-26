@@ -55,7 +55,7 @@ logging.getLogger('LabApp').addFilter(NoNodeJSWarningFilter())\n\
 " > ${HOME}/.jupyter/jupyter_lab_config.py
 
 # Install JupyterLab extensions into Sage's Python environment
-RUN /usr/bin/sage -sh -c 'python -m pip install --no-cache-dir jupyter-offlinenotebook jupyterlab-filesystem-access nbgitpuller'
+RUN /usr/bin/sage -sh -c 'python -m pip install --no-cache-dir jupyter-offlinenotebook jupyterlab-filesystem-access nbgitpuller pycryptodome'
 
 # Install Git for nbgitpuller
 USER root
